@@ -1,0 +1,11 @@
+HISTO-UNO - BAN GON DE UP GITHUB
+
+1. Giai nen ZIP nay.
+2. Upload toan bo noi dung ben trong len repository emilyfy/histo-uno, giu nguyen thu muc src, public va .github.
+3. Neu GitHub Web bao file qua lon, upload tung dot (moi dot 10-20 files) va commit moi dot; KHONG xoa anh trong public/images.
+4. Settings > Pages > Source: GitHub Actions.
+5. Actions: cho workflow Deploy HISTO-UNO to GitHub Pages chay den dau xanh.
+6. Link: https://emilyfy.github.io/histo-uno/
+
+Anh PNG/JPEG trong public/images da duoc chuyen sang WebP chat luong cao va cac duong dan trong JSON da duoc cap nhat.
+Khong upload .env that hoac Supabase service_role key.

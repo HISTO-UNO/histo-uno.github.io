@@ -1,0 +1,5 @@
+{
+  "version": "2026.12.23.1",
+  "releasedAt": "2026-12-23T00:00:00+07:00",
+  "notes": "Refined dossier hero layouts with per-dossier image backdrops, prominent lead text above dates, improved content typography and label emphasis, clickable glossary terms and map locations, redesigned challenge interface, and removed the visit analytics data note without changing table data."
+}

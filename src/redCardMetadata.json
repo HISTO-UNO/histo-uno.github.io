@@ -1,0 +1,90 @@
+[
+  {
+    "code": "NV-01",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Lê Trung Đình",
+    "years": "1863–1885",
+    "image": "/images/red/nv01.png"
+  },
+  {
+    "code": "NV-02",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Trương Định",
+    "years": "1820–1864",
+    "image": "/images/red/nv02.png"
+  },
+  {
+    "code": "SK-01",
+    "kind": "SK",
+    "colorGroup": "ĐỎ",
+    "name": "Cuộc khởi nghĩa Cần Vương Quảng Ngãi (7/1885)",
+    "years": "7/1885",
+    "image": "/images/red/sk01.png"
+  },
+  {
+    "code": "NV-03",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Nguyễn Tự Tân",
+    "years": "1848–1885",
+    "image": "/images/red/nv03.png"
+  },
+  {
+    "code": "NV-04",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Lê Khiết",
+    "years": "1857–1908",
+    "image": "/images/red/nv04.png"
+  },
+  {
+    "code": "NV-05",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Trần Kỳ Phong",
+    "years": "1872–1946",
+    "image": "/images/red/nv05.png"
+  },
+  {
+    "code": "SK-02",
+    "kind": "SK",
+    "colorGroup": "ĐỎ",
+    "name": "Phong trào chống sưu thuế ở Quảng Ngãi (1908)",
+    "years": "1908",
+    "image": "/images/red/sk02.png"
+  },
+  {
+    "code": "NV-06",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Nguyễn Nghiêm",
+    "years": "1904–1931",
+    "image": "/images/red/nv06.png"
+  },
+  {
+    "code": "NV-07",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Nguyễn Bá Loan",
+    "years": "Khoảng 1857–1908",
+    "image": "/images/red/nv07.png"
+  },
+  {
+    "code": "NV-08",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Nguyễn Tấn Kỳ",
+    "years": "1853–1913",
+    "image": "/images/red/nv08.png"
+  },
+  {
+    "code": "NV-09",
+    "kind": "NV",
+    "colorGroup": "ĐỎ",
+    "name": "Trương Quang Giao",
+    "years": "1910–1983",
+    "image": "/images/red/nv09.png"
+  }
+]
