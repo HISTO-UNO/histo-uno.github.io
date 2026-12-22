@@ -1,0 +1,29 @@
+HISTO-UNO · BẢN GIAO DIỆN 2026.12.22.6
+
+1. Thanh điều hướng:
+   - Giữ header dùng chung ở cấp App, luôn có mặt khi đổi route.
+   - Header nằm đầu tài liệu (absolute), không fixed/sticky; cuộn xuống sẽ khuất.
+   - Menu compact hơn, khoảng cách và cỡ chữ cân đối; active route đậm/sáng và có gạch chân.
+   - Trang nội dung được tăng khoảng đệm đầu trang để không bị menu đè lên tiêu đề.
+
+2. Kho lưu trữ:
+   - Tăng phân cấp tiêu đề, thu gọn số liệu, thanh thao tác và thẻ thử thách.
+   - Dùng nền giấy ấm và tông nâu/xanh đồng bộ.
+   - Ẩn header phụ cũ vì đã có header chung.
+
+3. Hai thẻ Kho nhân vật / Kho di sản:
+   - Dùng ảnh lịch sử lưu sẵn trong public/images của dự án: chân dung minh họa nhân vật và ảnh Lý Sơn.
+   - Giảm độ đậm của lớp phủ, thêm lớp tối nhẹ để chữ rõ mà ảnh vẫn hiện.
+   - Viền nhấn màu đỏ/đỏ đất và xanh ngọc; hover nâng nhẹ.
+
+4. Tài khoản:
+   - Nhấn Tài khoản mở route /tai-khoan (trang riêng), không mở popover nhỏ.
+   - Trang riêng có form đăng nhập/đăng ký; nếu đã đăng nhập thì hiện hồ sơ, điểm, lượt truy cập và chức năng đổi ảnh đại diện.
+   - Ảnh đại diện hiển thị lại trên nút tài khoản sau khi tải trang.
+
+5. Bảo toàn:
+   - Không đổi dữ liệu hồ sơ, mã NV/SK/DT/VH, thử thách, QR, UNO hay baseline lượt truy cập.
+
+Kiểm tra:
+- Đã kiểm tra cú pháp JSON metadata.
+- Chưa xác nhận được production build trong môi trường tạo file vì Vite binary chưa được cài hoàn chỉnh; hãy chạy npm install và npm run build tại VS Code.

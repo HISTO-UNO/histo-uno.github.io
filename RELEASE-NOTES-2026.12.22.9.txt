@@ -1,0 +1,10 @@
+HISTO-UNO · 2026.12.22.9
+
+1. Thêm tab Lượt truy cập trên thanh điều hướng, route /luot-truy-cap.
+2. Bảng 1: thống kê 04 tuần theo THPT Trần Kỳ Phong, THPT Bình Sơn, THPT Lê Quý Đôn; giữ nguyên số liệu và mô tả hoạt động theo Phụ lục 7. Có biểu đồ cột tổng lượt quét theo tuần.
+3. Bảng 2: giữ nguyên Top 5 hồ sơ, thứ hạng, mã, tên, nhóm màu, lượt truy cập, tỉ lệ và nội dung học sinh quan tâm. Có thanh so sánh trực quan.
+4. Gỡ huy hiệu lượt truy cập nổi trên các trang, thay bằng tab dữ liệu riêng.
+5. Nguồn và ghi chú phương pháp được hiển thị dưới hai bảng.
+6. Không thay đổi dữ liệu hồ sơ, QR, thử thách, UNO, tài khoản hoặc nội dung bảng gốc.
+
+Lưu ý: số liệu trên tab là dữ liệu thực nghiệm 04 tuần trong Phụ lục 7, không phải dashboard thời gian thực.

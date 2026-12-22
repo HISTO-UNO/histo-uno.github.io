@@ -1,0 +1,19 @@
+HISTO-UNO – FIX HIỂN THỊ MÁY TÍNH / ĐIỆN THOẠI
+
+Đã chỉnh:
+1. Đồng bộ font nội dung hồ sơ trên desktop và mobile bằng Source Serif 4, có fallback Georgia/Times New Roman.
+2. Font chức năng và điều hướng giữ Be Vietnam Pro sans-serif.
+3. Thu gọn thanh điều hướng hồ sơ trên điện thoại thành một hàng cuộn ngang, không tự xuống nhiều dòng.
+4. Cân lại chiều rộng trang đọc hồ sơ và sidebar trên desktop; giảm padding và chiều cao hero.
+5. Chuẩn hóa cỡ chữ nội dung: desktop khoảng 16px, mobile khoảng 16–17px.
+6. Làm sạch các tên file ảnh và tham số URL bị rò từ PDF extraction trong phần văn bản hồ sơ; giữ lại chú thích tư liệu.
+7. Giữ nguyên cấu trúc nội dung, các chức năng điều hướng, QR và dữ liệu còn lại.
+
+Chạy:
+  npm install
+  npm run dev
+
+Build:
+  npm run build
+
+Lưu ý: npm ci trong môi trường đóng gói bị timeout nên chưa xác minh được production build tại đây.

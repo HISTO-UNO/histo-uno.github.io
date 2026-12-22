@@ -1,0 +1,21 @@
+HISTO-UNO · PHIÊN BẢN 2026.12.23.1
+
+1. Hồ sơ NV/SK/DT/VH
+- Thay nền nâu phẳng của phần đầu hồ sơ bằng ảnh tư liệu riêng của từng hồ sơ, lấy từ bộ ảnh đã có trong website. Ảnh được phủ lớp tối để bảo đảm độ tương phản và không thay thế ảnh đại diện.
+- Đưa câu giới thiệu/câu dẫn lên ngay dưới tên hồ sơ, trước niên đại.
+- Tăng độ rõ của nội dung, phân cấp mục chính/mục phụ và nhấn mạnh nhãn thông tin đứng trước dấu hai chấm.
+- Bổ sung chú giải nhấn để mở popup cho các thuật ngữ lịch sử/khảo cổ thường gặp.
+- Bổ sung liên kết Google Maps cho các địa danh liên quan, mở ở tab mới.
+
+2. Thử thách
+- Thiết kế lại khung thử thách theo phong cách bảo tàng số: tiến độ, thẻ thử thách, câu hỏi, hồ sơ liên quan và vùng nhập đáp án.
+- Tăng kích thước chữ, độ tương phản, bo góc và animation nhẹ.
+- Giữ nguyên câu hỏi, đáp án, cách chấm, điểm thưởng và liên kết QR.
+- Sửa nhãn loại hồ sơ để phân biệt đúng NV/SK/DT/VH.
+
+3. Tab Lượt truy cập
+- Bỏ khung ghi chú dữ liệu ở cuối tab theo yêu cầu.
+- Không thay đổi số liệu hoặc nội dung hai bảng.
+
+4. Bảo toàn
+- Giữ nguyên đăng nhập nickname, tài khoản, UNO, QR, tiến độ và dữ liệu hồ sơ hiện có.

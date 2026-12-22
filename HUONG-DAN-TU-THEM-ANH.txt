@@ -1,0 +1,109 @@
+HƯỚNG DẪN TỰ THÊM ẢNH VÀO HISTO-UNO
+====================================
+
+Tớ đã chuẩn bị sẵn một khu vực riêng để cậu tự thêm ảnh. Khi thêm ảnh mới,
+cậu KHÔNG cần sửa App.jsx, không cần sửa file nội dung PDF và không cần thay
+đổi các chức năng khác.
+
+A. CHÉP ẢNH VÀO ĐÚNG THƯ MỤC
+---------------------------
+1. Mở thư mục dự án HISTO-UNO.
+2. Mở: public > images > my-uploads
+3. Chép ảnh của cậu vào đây.
+4. Nên dùng JPG, PNG hoặc WEBP; tên file không dấu, không khoảng trắng.
+   Ví dụ: dinh-mon-01.jpg, dien-truong-ba-01.webp.
+
+B. KHAI BÁO ẢNH
+---------------
+1. Mở file: src > myImageAssets.js
+   Có thể mở bằng VS Code hoặc Notepad.
+2. Tìm dòng:
+   const myImageAssets = {
+3. Thêm mã hồ sơ và đường dẫn ảnh vào trong cặp ngoặc nhọn.
+
+Ví dụ đầy đủ:
+
+const myImageAssets = {
+  'NV-13': [
+    {
+      src: '/images/my-uploads/dinh-mon-01.jpg',
+      caption: 'Chân dung Đinh Môn – Anh hùng A Mét',
+    },
+    {
+      src: '/images/my-uploads/dinh-mon-02.jpg',
+      caption: 'Tư liệu về quê hương và hoạt động của Đinh Môn',
+    },
+  ],
+
+  'VH-03': [
+    {
+      src: '/images/my-uploads/dien-truong-ba-01.webp',
+      caption: 'Không gian Di tích Điện Trường Bà',
+    },
+  ],
+}
+
+export default myImageAssets
+
+C. MÃ HỒ SƠ CẦN DÙNG
+--------------------
+Dùng đúng mã ở dưới ảnh trong trang bộ sưu tập. Một số mã đang chưa có ảnh:
+
+THẺ TÍM:
+- SK-03: Khởi nghĩa Ba Tơ
+- SK-04: Phong trào kháng Pháp của đồng bào Xơ Đăng & Ba Na
+- NV-11: Nguyễn Chánh
+- NV-12: Nguyễn Đôn
+- SK-05: Cách mạng Tháng Tám tại Quảng Ngãi & Kon Tum
+- VH-01: Không gian văn hóa Cồng chiêng Tây Nguyên
+- NV-14: Y Buông
+- NV-10: Phạm Kiệt
+
+THẺ XANH LÁ:
+- SK-06: Khởi nghĩa Trà Bồng và miền Tây Quảng Ngãi
+- SK-10: Chiến thắng Đăk Tô – Tân Cảnh
+- SK-11: Chiến dịch Giải phóng tỉnh Kon Tum và tỉnh Quảng Ngãi
+- NV-16: Trần Văn Trà
+- NV-17: Trần Quý Hai
+- NV-18: Ngô Tiến Dũng
+
+THẺ XANH DƯƠNG:
+- DT-03: Di tích khảo cổ Văn hóa Sa Huỳnh
+- DT-04: Di tích khảo cổ Lung Leng
+- VH-04: Nghệ thuật Bài chòi dân gian
+- VH-06: Nghề dệt thổ cẩm truyền thống của người Hrê
+- VH-07: Nghệ thuật trình diễn Chiêng ba của người Hrê
+- VH-08: Lễ cầu mưa của người Hrê
+
+Lưu ý: danh sách trên là các mã đang chưa có ảnh gắn trong bộ dữ liệu hiện tại;
+nếu một mã đã có ảnh sau khi cậu cập nhật, không cần thêm lại.
+
+D. THÊM NHIỀU ẢNH CHO MỘT HỒ SƠ
+--------------------------------
+Đặt nhiều ảnh trong cùng một danh sách [ ... ], mỗi ảnh là một object { ... }.
+Ảnh đầu tiên được dùng làm ảnh bìa trong danh sách bộ thẻ; các ảnh sau xuất hiện
+trong khu vực hình ảnh của hồ sơ.
+
+E. LƯU VÀ XEM WEBSITE
+---------------------
+- Nhấn Ctrl + S để lưu file myImageAssets.js.
+- Nếu website đang chạy bằng npm run dev, trình duyệt thường tự cập nhật.
+- Nếu chưa thấy ảnh, tải lại trang bằng Ctrl + F5.
+- Nếu đưa website lên hosting, nhớ tải cả thư mục public/images/my-uploads lên.
+
+F. LỖI THƯỜNG GẶP
+-----------------
+- Sai tên file hoặc sai chữ hoa/thường.
+- Quên dấu phẩy giữa hai ảnh hoặc giữa hai mã hồ sơ.
+- Đặt ảnh ngoài public/images/my-uploads.
+- Gõ sai mã hồ sơ.
+- Đường dẫn phải có dạng /images/my-uploads/ten-anh.jpg, không ghi public ở đầu.
+
+Cậu chỉ cần thêm ảnh và sửa myImageAssets.js. Những phần khác của website
+được giữ nguyên.
+
+
+MA HO SO CHINH THUC
+Su dung ma NV/SK/DT/VH theo file MÃ SỐ.pdf. Cac ma WAIT-* cu khong con duoc su dung trong website.
+24 ho so da hoan thien noi dung va thu thach: 11 ho so Do; NV-10, DT-01, NV-13, VH-02; NV-15, SK-07, SK-09, NV-19; DT-02, VH-03, VH-05, VH-09, DT-05.
+20 ho so con lai van duoc giu trong danh muc de bo sung sau.

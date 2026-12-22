@@ -1,0 +1,30 @@
+HISTO-UNO · 2026.12.22.8
+
+Mục tiêu:
+- Đưa phần đầu các trang nội dung về bố cục banner ảnh gọn như hình tham chiếu: ảnh lịch sử phủ ngang, tiêu đề tập trung, nội dung bên dưới xuất hiện ngay sau banner.
+- Không dùng các hero quá cao, nền phẳng, hoặc nhiều ảnh chia cột chiếm hết màn hình.
+
+Đã cập nhật:
+1. Kho nhân vật / Kho di sản:
+   - Hero cao khoảng 330px trên desktop, 285px trên mobile.
+   - Chỉ dùng một ảnh chủ đạo ở nền, không còn ba ảnh lớn chia cột.
+   - Tăng độ sáng và giảm lớp phủ tối; tiêu đề và mô tả căn giữa.
+   - Số lượng hồ sơ đặt gọn bên dưới mô tả.
+2. Lịch sử Quảng Ngãi và các trang bộ sưu tập:
+   - Banner ảnh tư liệu ngang, tiêu đề căn giữa, chiều cao gọn.
+3. Bản đồ ký ức:
+   - Ảnh Lý Sơn làm nền, giảm chiều cao hero, giữ thống kê ở cuối banner.
+4. Kho lưu trữ:
+   - Banner ảnh tư liệu ngắn, giảm độ tối, giữ khu vực danh sách phía dưới.
+5. Trang chủ:
+   - Hai thẻ Kho nhân vật / Kho di sản giảm chiều cao, vẫn giữ ảnh nền và viền phân biệt.
+6. Thẻ phân loại:
+   - Ảnh sáng hơn, lớp phủ nhẹ hơn để nhận ra ảnh nhưng chữ vẫn dễ đọc.
+
+Bảo toàn:
+- Không sửa dữ liệu hồ sơ, mã NV/SK/DT/VH, câu hỏi thử thách, QR, tài khoản, điểm hoặc tiến độ UNO.
+- Chỉ cập nhật CSS và metadata phiên bản.
+
+Kiểm tra:
+- JSON version.json hợp lệ.
+- Chưa chạy được npm build ở môi trường này nếu thiếu dependencies; chạy npm install và npm run build trong VS Code.

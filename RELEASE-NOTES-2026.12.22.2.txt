@@ -1,0 +1,14 @@
+HISTO-UNO · BẢN PHÁT HÀNH 2026.12.22.2
+
+- Thanh điều hướng trang chủ được chia thành hai tầng như ảnh tham chiếu.
+- Nền điều hướng bán trong suốt, có hiệu ứng kính mờ và chuyển động hover nhẹ.
+- Giữ nguyên các mục điều hướng, tìm kiếm và tài khoản hiện có.
+- Thêm hiển thị phiên bản ở góc trên. Website kiểm tra public/version.json định kỳ;
+  khi phát hiện version mới, nút chuyển thành “Cập nhật website”. Người dùng nhấn
+  nút để tải lại phiên bản mới.
+- Logo hiện vẫn là chữ HISTO-UNO/H để chờ thay bằng logo chính thức do chủ dự án tải lên.
+
+Khi phát hành bản tiếp theo:
+1. Tăng version trong src/App.jsx tại HISTO_APP_VERSION.
+2. Cập nhật cùng version trong public/version.json.
+3. Build và deploy lại toàn bộ thư mục dist.

@@ -1,0 +1,30 @@
+HISTO-UNO · BẢN ĐỒNG BỘ GIAO DIỆN TOÀN TRANG 2026.12.22.7
+
+1. Trang chủ:
+   - Hai thẻ Kho nhân vật và Kho di sản được bổ sung ảnh nền tư liệu thực tế từ kho ảnh local của dự án.
+   - Thẻ có lớp phủ tối, viền nhấn màu đỏ đất / xanh ngọc, chữ rõ và hiệu ứng hover nhẹ.
+   - Bố cục cân đối, responsive.
+
+2. Đồng bộ điều hướng:
+   - Giữ GlobalSiteHeader dùng chung cho mọi route.
+   - Ẩn các collection-page-nav cũ để tránh header kép / sticky riêng từng trang.
+   - Header dùng gradient tối trong suốt ở phần đầu để chữ trắng dễ đọc trên cả hero ảnh và các trang nền sáng.
+   - Không dùng nền kính mờ hoặc thanh đặc; header vẫn cuộn khuất theo tài liệu.
+   - Các trang nội dung có khoảng đệm đầu trang đồng bộ để không bị header đè.
+
+3. Kho lưu trữ:
+   - Chuyển phần mở đầu thành hero ảnh tư liệu tối màu, cùng vibe HISTO-UNO.
+   - Chữ và số liệu có tương phản tốt.
+   - Khu danh sách thử thách bên dưới giữ nền sáng để dễ đọc và thao tác.
+
+4. Kho nhân vật / Kho di sản:
+   - Ảnh danh mục được đưa lên đúng lớp hiển thị, không bị z-index ẩn sau nền.
+   - Hiệu ứng zoom ảnh nhẹ khi hover.
+   - Tiếp tục dùng ảnh tư liệu hiện có trong website.
+
+5. Bảo toàn:
+   - Không thay đổi dữ liệu hồ sơ, mã NV/SK/DT/VH, thử thách, QR, UNO, tài khoản hoặc lượt truy cập.
+
+Kiểm tra:
+   - Đã kiểm tra đường dẫn các ảnh local được dùng và metadata JSON.
+   - Production build chưa thể xác nhận do npm install bị ngắt trong môi trường đóng gói. Cần chạy npm install và npm run build trong VS Code.

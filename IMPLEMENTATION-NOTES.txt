@@ -1,0 +1,12 @@
+HISTO-UNO - GHI CHÚ TRIỂN KHAI
+
+- Giữ nguyên các tệp dữ liệu hồ sơ và nội dung hiện có; phần cập nhật tập trung vào giao diện, điều hướng, tài khoản và ghi nhận hoạt động.
+- Trang hồ sơ được trình bày lại theo bố cục nhân vật/tư liệu: ảnh chân dung, tên và thông tin nhận diện, phần nội dung đọc, tư liệu liên quan và dòng thời gian trích từ chính các mốc năm trong nội dung.
+- Bổ sung trang Bản đồ ký ức có chọn cụm địa danh, lọc loại hồ sơ và mở hồ sơ liên quan. Vị trí là lược đồ theo từ khóa trong tư liệu, không phải tọa độ địa lý được khảo sát.
+- Bổ sung trang Vinh danh. Bảng xếp hạng ưu tiên điểm tích lũy; lượt truy cập chỉ là số liệu thống kê và không làm tăng điểm.
+- Tài khoản dùng nickname + mật khẩu, không dùng Google OAuth và không có trường email người dùng. Không có chức năng tự khôi phục mật khẩu vì hệ thống không thu email/số điện thoại.
+- Chế độ local lưu tài khoản/điểm trên trình duyệt. Đồng bộ tài khoản, lượt truy cập và bảng xếp hạng toàn hệ thống cần cấu hình Supabase bằng SUPABASE-SETUP.md.
+- Điểm đọc: +3 khi người dùng ở lại ít nhất 10 giây và cuộn tới phần nội dung; mỗi hồ sơ chỉ ghi nhận một lần/tài khoản.
+- Điểm thử thách: +10 cho mỗi câu trả lời đúng, chỉ một lần/thử thách/tài khoản; hoàn thành toàn bộ thử thách của hồ sơ được cộng thêm +5 một lần.
+- Lượt truy cập được ghi nhận theo tab-session sau khi đăng nhập, không cộng điểm. Reload cùng tab trong cùng phiên không tăng lượt.
+- Các luồng QR và thử thách hiện có được giữ lại. Khu vực giải mật mã chưa có đáp án chính thức nên không ghi điểm giả định.

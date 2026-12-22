@@ -1,0 +1,15 @@
+HISTO-UNO · BẢN SỬA THANH ĐIỀU HƯỚNG 2026.12.22.5
+
+Sửa đúng theo video tham chiếu:
+1. Tách thanh điều hướng thành GlobalSiteHeader và render ở cấp App, bên ngoài page component. Vì vậy khi chuyển route, thanh điều hướng luôn được render ở đầu trang mới, không biến mất khi rời trang chủ.
+2. Header dùng position:absolute ở đầu trang, không dùng fixed hoặc sticky. Khi cuộn xuống, header đi theo tài liệu và khuất khỏi màn hình như video.
+3. Header nền hoàn toàn trong suốt, không có nền kính, không blur, không ảnh nền riêng. Ảnh hero của từng trang hiển thị phía sau header và tự thay đổi theo trang.
+4. Tăng kích thước chữ menu lên khoảng 13px desktop, tăng khoảng cách giữa các mục, hàng logo/tài khoản và hàng điều hướng cân đối hơn.
+5. Mục đang xem có chữ đậm hơn, sáng hơn và gạch chân chuyển động nhẹ.
+6. Logo chữ HISTO-UNO vẫn là placeholder; có thể thay bằng logo ảnh sau.
+7. Tìm kiếm hồ sơ, nút phiên bản, tài khoản và ảnh đại diện được giữ trong header dùng chung.
+8. Trang hồ sơ vẫn giữ nút link QR, đặt xuống dưới khu vực điều hướng.
+
+Kiểm tra:
+- JSON metadata đã parse hợp lệ.
+- Chưa xác nhận được production build: npm dependency installation bị gián đoạn trong môi trường kiểm tra. Cần chạy npm install và npm run build trong VS Code trước khi deploy.

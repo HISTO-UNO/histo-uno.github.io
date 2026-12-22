@@ -1,0 +1,27 @@
+HISTO-UNO · BẢN CẬP NHẬT 2026.12.22.3
+
+1. Bộ đếm lượt truy cập:
+   - Mốc hiển thị ban đầu: 2.179.
+   - Mỗi lần đăng nhập/đăng ký thành công sẽ ghi nhận thêm một lượt.
+   - Số hiển thị = 2.179 + tổng lượt ghi nhận sau mốc.
+
+2. Tài khoản và ảnh đại diện:
+   - Nhấn biểu tượng hoặc chữ Tài khoản khi chưa đăng nhập để mở giao diện đăng nhập/đăng ký.
+   - Sau khi đăng nhập, mở hồ sơ tài khoản và chọn ĐỔI ẢNH ĐẠI DIỆN.
+   - Trình duyệt mở bộ chọn ảnh của thiết bị; ảnh được thu nhỏ còn tối đa 320px và lưu cục bộ theo tài khoản trên thiết bị hiện tại.
+   - Ảnh đại diện chưa đồng bộ giữa nhiều thiết bị hoặc trình duyệt.
+
+3. Thanh điều hướng:
+   - Giữ bố cục hai tầng, các mục điều hướng hiện có và khu vực tài khoản.
+   - Dùng nền ảnh lịch sử với lớp phủ trong suốt nhẹ.
+   - Tắt backdrop blur để tránh cảm giác gương/kính mờ dày.
+   - Giữ font sans-serif gọn như ảnh tham chiếu; logo vẫn là placeholder HISTO-UNO chờ logo chính thức.
+
+4. Phiên bản:
+   - HISTO_APP_VERSION và public/version.json cùng đặt 2026.12.22.3.
+   - Bộ kiểm tra phiên bản cũ tiếp tục hoạt động.
+
+Trước khi xuất bản:
+   - Chạy npm install (hoặc npm ci), sau đó npm run build.
+   - Deploy toàn bộ thư mục dist, bao gồm public/version.json đã được Vite copy vào dist.
+   - Nếu muốn ảnh đại diện đồng bộ đa thiết bị, cần bổ sung Supabase Storage và cột avatar_url; bản này lưu ảnh ở trình duyệt hiện tại.

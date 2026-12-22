@@ -1,0 +1,23 @@
+HISTO-UNO – BẢN CẬP NHẬT THEO 3 PDF MỚI
+
+- Gỡ Vinh danh khỏi thanh điều hướng và bỏ route bảng xếp hạng khỏi luồng điều hướng.
+- Giữ thống kê lượt truy cập và hiển thị ở góc trên bên phải dưới thanh điều hướng.
+- Thanh điều hướng các trang chính được đặt sticky để luôn hiện khi cuộn.
+- Tắt tự động biến tên người/địa danh thành liên kết Wikipedia/Google Maps trong hồ sơ màu tím, xanh lá, xanh dương; giữ nội dung chữ và chú giải thuật ngữ.
+- Bỏ gallery ảnh gom ở đầu trang hồ sơ màu; ảnh được phân bố xen kẽ trong các mục nội dung, luân phiên trái/phải.
+- Trích xuất thêm ảnh tư liệu từ ba PDF mới vào public/images/color/{blue,green,purple}.
+- Giữ cấu trúc hồ sơ, route hồ sơ và route thử thách QR hiện có. Câu hỏi/đáp án tiếp tục được lấy từ trường questions trong colorDossierContent.json.
+
+LƯU Ý:
+- Một số hồ sơ trong JSON gốc vẫn đang là khung chờ bổ sung nếu PDF tương ứng không chứa nội dung đó. Không tự bịa nội dung để lấp.
+- Supabase cần cấu hình .env.local như bản trước để số lượt truy cập hiển thị dữ liệu toàn hệ thống; nếu chưa kết nối, dữ liệu thống kê cloud có thể không có.
+
+
+CAP NHAT BO SUNG - 24 HO SO HOAN THIEN
+- Chuan hoa ma 44 ho so theo file MA SO.pdf (NV/SK/DT/VH).
+- Danh dau 24 ho so co noi dung day du: 11 do, 4 tim, 4 xanh la, 5 xanh duong.
+- 20 ho so con lai duoc giu trong danh muc, chua tu tao noi dung moi.
+- Dong bo anh theo ma chinh thuc va bo chu placeholder THEO TU LIEU PDF khoi dong Profile.
+- Profile hero: anh bo goc ben trai, tieu de serif giu nguyen, dong thong tin phu sans-serif ro rang.
+- Navigation: nho gon, nen ban trong suot/blur, hover underline va page fade; da bo muc Vinh danh.
+- Link thu thach duoc tao tu cac cau hoi/ dap an co san; khong tu sang tac cau hoi con thieu.

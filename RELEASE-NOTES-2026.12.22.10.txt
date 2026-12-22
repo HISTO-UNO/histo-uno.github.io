@@ -1,0 +1,29 @@
+HISTO-UNO · PHIÊN BẢN 2026.12.22.10
+
+1. Tab Lượt truy cập
+- Thay ảnh nền cũ bằng tranh minh họa lịch sử Việt Nam dạng panorama từ Báo Nhân Dân.
+- Ảnh được đặt sáng hơn, phủ lớp tối vừa phải để tiêu đề nổi bật.
+- Có dòng ghi nguồn ảnh ở cuối banner.
+- Giữ nguyên toàn bộ số liệu, tên trường, thứ hạng, mã hồ sơ, tỉ lệ và mô tả trong hai bảng.
+- Tăng cỡ chữ, khoảng cách, độ tương phản của tiêu đề, số liệu, nhãn và bảng.
+- Font tiêu đề dùng Source Serif 4 với Georgia/Times New Roman dự phòng; nội dung dùng Be Vietnam Pro với Arial/Helvetica dự phòng để tránh lỗi font.
+- Biểu đồ và bảng giữ nguyên dữ liệu gốc.
+
+2. Bộ đếm lượt truy cập thực
+- Tách riêng bộ đếm đăng ký tài khoản mới khỏi số liệu thực nghiệm QR cố định 2.179.
+- Hiển thị tổng bắt đầu từ 2.179 + số tài khoản mới được tạo sau khi cập nhật.
+- Chỉ cộng 1 sau khi tạo tài khoản mới thành công.
+- Đăng nhập tài khoản cũ không cộng lượt.
+- Tab tự làm mới bộ đếm mỗi 15 giây.
+- Trong chế độ local không có máy chủ, bộ đếm chỉ chia sẻ trong cùng trình duyệt/thiết bị.
+- Để bộ đếm dùng chung trên website xuất bản, cần cấu hình Supabase URL/Anon Key và chạy migration:
+  supabase/registration-counter-migration.sql
+  trong Supabase SQL Editor. Schema đầy đủ cũng đã được cập nhật tại supabase/schema.sql.
+
+3. Tài khoản
+- Nút Tài khoản trên thanh điều hướng lớn hơn nhẹ, tăng kích thước biểu tượng và chữ.
+- Không thay đổi đăng nhập nickname, mật khẩu, hồ sơ hoặc ảnh đại diện.
+
+4. Bảo toàn
+- Không sửa hai bảng dữ liệu QR gốc.
+- Không thay đổi hồ sơ NV/SK/DT/VH, nội dung thử thách, QR, game UNO, dữ liệu điểm.

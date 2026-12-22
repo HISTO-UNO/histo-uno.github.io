@@ -1,0 +1,17 @@
+HISTO-UNO · NAVIGATION REBUILD 2026.12.22.4
+
+Đã sửa theo video tham chiếu:
+- Header toàn cục position: fixed, top: 0, z-index cao, giữ nguyên khi cuộn và khi đổi route.
+- Header nền hoàn toàn transparent, không có panel xám/nâu, không có background-image riêng, không backdrop blur, không shadow.
+- Hình hero/video của từng trang hiển thị xuyên phía sau header.
+- Hàng trên: wordmark tạm HISTO-UNO ở góc trái; phiên bản và Tài khoản ở góc phải.
+- Hàng dưới: menu căn trái theo cụm, tìm kiếm ở mép phải; font Be Vietnam Pro gọn, không letter-spacing rộng.
+- Ẩn ô chữ H giả logo; chờ chủ dự án cung cấp logo chính thức.
+- Trang hồ sơ bỏ thanh điều hướng lặp lại; giữ nút LINK HỒ SƠ / LINK QR dưới dạng shortcut nổi trên hero.
+- Các route tiếp tục dùng chung header toàn cục.
+
+Cần chạy:
+npm install
+npm run build
+
+Khi deploy, tải toàn bộ thư mục dist và đảm bảo dist/version.json được deploy cùng.
